@@ -1,0 +1,15 @@
+Feuerball;0;20;85
+Eislanze;0;18;70
+Donnerschlag;0;25;90
+Schild des Lichts;1;12;40
+Steinhaut;1;15;60
+Magische Barriere;1;20;75
+Heilung;2;10;55
+Groﬂe Heilung;2;18;80
+Regeneration;2;8;45
+Illusionsnebel;3;5;10
+Teleportation;3;10;0
+Unsichtbarkeit;3;15;0
+Blitzschlag;0;22;88
+Erdwall;1;14;50
+Segen der Ahnen;2;20;95

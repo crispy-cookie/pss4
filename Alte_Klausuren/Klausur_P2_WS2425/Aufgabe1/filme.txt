@@ -1,0 +1,16 @@
+Titel;Erscheinungsjahr;Dauer;Bewertung
+Inception;2010;148;9.0
+Interstellar;2014;169;8.6
+The Dark Knight;2008;152;9.1
+Pulp Fiction;1994;154;8.9
+Forrest Gump;1994;142;8.8
+Die Matrix;1999;136;8.7
+Fight Club;1999;139;8.8
+Der Herr der Ringe: Die Gefährten;2001;178;8.8
+Der Herr der Ringe: Die zwei Türme;2002;179;8.7
+Der Herr der Ringe: Die Rückkehr des Königs;2003;201;8.9
+Die Verurteilten;1994;142;9.3
+Der Pate;1972;175;9.2
+Der Pate II;1974;202;9.0
+Schindlers Liste;1993;195;8.9
+Das Schweigen der Lämmer;1991;118;8.6

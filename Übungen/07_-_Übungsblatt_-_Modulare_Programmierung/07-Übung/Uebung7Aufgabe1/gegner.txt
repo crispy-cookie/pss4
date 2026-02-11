@@ -1,0 +1,22 @@
+20
+Name;Staerke;Verteidigung;Lebenspunkte;Schwaeche;Resistenz;
+Inferno-Drache;10;5;100;3;2;
+Frostmarschall;7;8;80;2;3;
+Titan der Stahlberge;15;15;150;0;1;
+Arachne, die Spinnenkönigin;8;5;90;2;0;
+Gletschertroll;6;6;85;2;3;
+Magmagedön;12;10;120;3;2;
+Schattenwächter des Universums;9;7;110;0;1;
+Flammenfalke;4;3;60;3;2;
+Eisenseele;6;9;95;2;3;
+Magier des Flammenreichs;5;4;50;3;2;
+Frostwächter des Nordens;10;8;130;2;3;
+Infernalischer Höllenhund;8;5;75;3;2;
+Berserker des Sturms;14;12;140;1;0;
+Vampir des Blitzes;7;6;100;2;3;
+Sturmkoloss;13;14;160;0;1;
+Knochenschlächter;6;5;70;1;2;
+Vulkanlord;9;10;120;3;2;
+Eiswind, der Wächter des Nordens;11;7;110;2;3;
+Schwingenengel der Apokalypse;5;6;80;1;2;
+Eisfluch-Magier;4;3;55;3;2;

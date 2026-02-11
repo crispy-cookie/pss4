@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1733750006 source:z:\lkba\2024-ws\progra 2\Übungen\05-Übung\uebung5aufgabe1\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1733750006 source:z:\lkba\2024-ws\progra 2\Übungen\05-Übung\lösung\uebung5aufgabe1\main.c
+	<stdio.h>
+	<stdlib.h>
+

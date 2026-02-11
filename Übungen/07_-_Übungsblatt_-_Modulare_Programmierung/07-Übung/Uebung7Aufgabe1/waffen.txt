@@ -1,0 +1,16 @@
+Name;Staerke_Mod;Schaden;Waffentyp
+Speer des Sturms;5;15;0;
+Keule der Zerstörung;3;10;1;
+Flammenklinge;7;20;2;
+Eislanze der Kälte;4;12;3;
+Stahlspitzhacke;6;18;0;
+Kriegshammer der Titanen;8;25;1;
+Feuerstab der Magier;2;8;2;
+Frostschwert;5;14;3;
+Schwert des Phoenix;6;22;2;
+Donneraxt;7;17;0;
+Sturmbogen;4;11;1;
+Magischer Eisbogen;3;9;3;
+Feuerpfeil der Rache;5;16;2;
+Schwarze Dolch;2;7;0;
+Zornhammer;8;30;1;

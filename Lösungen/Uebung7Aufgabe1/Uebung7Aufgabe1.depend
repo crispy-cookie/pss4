@@ -1,0 +1,45 @@
+# depslib dependency file v1.0
+1736767230 source:z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\globals.c
+	"globals.h"
+
+1736767187 z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\globals.h
+
+1736767262 source:z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"zauber/zauber.h"
+	"waffe/waffe.h"
+	"gegner/gegner.h"
+
+1736767263 z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\zauber\zauber.h
+	"../globals.h"
+
+1736767298 z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\waffe\waffe.h
+	"../globals.h"
+
+1736767269 z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\gegner\gegner.h
+	"../globals.h"
+
+1736767291 source:z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\gegner\gegner.c
+	"gegner.h"
+	<stdio.h>
+
+1736767317 source:z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\waffe\waffe.c
+	"waffe.h"
+	<stdio.h>
+
+1736768332 source:z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\magisch\zauber\zauber.c
+	"zauber.h"
+
+1736768489 z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\magisch\zauber\zauber.h
+	"../../globals.h"
+
+1736768550 source:z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\magisch\zauberbuch\zauberbuch.c
+	<stdlib.h>
+	<stdio.h>
+	"zauberbuch.h"
+
+1736768501 z:\lkba\2024-ws\progra 2\Übungen\07-Übung\lösung\uebung7aufgabe1\magisch\zauberbuch\zauberbuch.h
+	"../zauber/zauber.h"
+

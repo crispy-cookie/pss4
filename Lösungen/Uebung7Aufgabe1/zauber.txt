@@ -1,0 +1,17 @@
+Zaubername;Schaden;Heilung;Zauber-Typ;Kosten
+15
+Feuerball;50;0;2;20
+Eissturm;40;0;3;25
+Heilung;0;30;2;15
+Blitzschlag;60;0;1;30
+Schild;0;0;0;10
+Magischer Pfeil;30;0;2;12
+Eisiger Nebel;20;0;3;18
+Flammenwand;80;0;2;40
+Heiliger Segen;0;50;0;22
+Kettenblitz;35;0;1;28
+Flugdrachen;0;0;2;50
+Frostbeben;55;0;3;35
+Manaentzug;0;0;1;25
+Erdbeben;70;0;1;45
+Flammenregen;45;0;2;30

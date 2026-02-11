@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1730732634 source:z:\lkba\2024-ws\progra 2\Übungen\02-Übung\uebung2aufgabe1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

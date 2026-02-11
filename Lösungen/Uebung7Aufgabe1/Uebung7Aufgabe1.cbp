@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Uebung7Aufgabe1" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Uebung2Aufgabe5" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Uebung2Aufgabe5" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="gegner.txt" />
+		<Unit filename="gegner/gegner.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="gegner/gegner.h" />
+		<Unit filename="globals.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="globals.h" />
+		<Unit filename="magisch/magisch.h" />
+		<Unit filename="magisch/zauber/zauber.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="magisch/zauber/zauber.h" />
+		<Unit filename="magisch/zauberbuch/zauberbuch.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="magisch/zauberbuch/zauberbuch.h" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="waffe/waffe.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="waffe/waffe.h" />
+		<Unit filename="waffen.txt" />
+		<Unit filename="zauber.txt" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
